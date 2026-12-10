@@ -23,6 +23,20 @@ window.PORTFOLIO_PROJECTS = [
     role: { zh: "完成场景交互、第三人称控制、剧情流程、HUD、灯光与验证工具。", en: "Implemented scene interactions, third-person control, narrative flow, HUD, lighting, and validation tools." },
     tech: ["Unity 6", "C#", "Cinemachine", "Input System", "Shader"],
     media: { status: "author-demo", poster: "assets/posters/disaster.jpg", previews: [{ path: "assets/videos-480p/live-onward-480p.mp4", hdPath: "assets/videos-720p/live-onward-720p.mp4", qualitySources: { "480": "assets/videos-480p/live-onward-480p.mp4", "720": "assets/videos-720p/live-onward-720p.mp4", "1080": "https://github.com/wang-qingfeng-dev/portfolio-site/releases/download/media-1080p-v1/live-onward-1080p.mp4" }, label: { zh: "向生而行完整演示", en: "Full Live Onward demo" }, duration: "16:37" }], note: { zh: "完整灾害教育交互演示：探索场景、应急流程和任务反馈。", en: "Full disaster-education interaction demo: scene exploration, emergency procedures, and task feedback." } },
+    exhibitions: [{
+      year: "2026",
+      title: { zh: "回响 · 第七届产教融合实践教学成果展演季", en: "Echoes · 7th Student Work Showcase" },
+      note: {
+        zh: "2026 年 12 月 10 日，《向生而行》在重庆对外经贸学院影视融媒体学院展出。现场运行了 Unity 游戏版本，并配备 DualSense 手柄。",
+        en: "Live Onward was exhibited on December 10, 2026, at Chongqing College of International Business and Economics. The exhibit featured a running Unity build with a DualSense controller."
+      },
+      images: ["assets/exhibitions/live-onward-2026-demo.jpg", "assets/exhibitions/live-onward-2026-project-board.jpg", "assets/exhibitions/live-onward-2026-event-poster.jpg"],
+      imageDescriptions: [
+        { zh: "《向生而行》现场运行画面与 DualSense 手柄", en: "Live Onward running at the exhibit with a DualSense controller" },
+        { zh: "《向生而行》作品展牌", en: "Live Onward project board" },
+        { zh: "「回响」展演季海报及展览日期", en: "Echoes showcase poster with the exhibition date" }
+      ]
+    }],
     links: []
   },
   {

@@ -827,12 +827,18 @@
       item.appendChild(note);
       const gallery = document.createElement("div");
       gallery.className = "exhibition-gallery";
-      (exhibition.images || []).forEach((imagePath) => {
+      (exhibition.images || []).forEach((imagePath, index) => {
+        const photo = document.createElement("a");
+        photo.href = imagePath;
+        photo.target = "_blank";
+        photo.rel = "noopener";
         const image = document.createElement("img");
         setAssetWithFallback(image, imagePath);
-        image.alt = `${text(project.title)} · ${text(exhibition.title)}`;
+        const description = exhibition.imageDescriptions?.[index];
+        image.alt = description ? text(description) : `${text(project.title)} · ${text(exhibition.title)}`;
         image.loading = "lazy";
-        gallery.appendChild(image);
+        photo.appendChild(image);
+        gallery.appendChild(photo);
       });
       item.appendChild(gallery);
       section.appendChild(item);
